@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #d9d9d9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.card {
+  background: #f2f2f2;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  width: 100%;
+ max-width: 500px;    
+}
+
+/* Title */
+.title {
+  font-size: clamp(22px, 4vw, 32px);
+  margin-bottom: 20px;
+  color: #2c2c2c;
+}
+
+/* Counter Number */
+.count {
+  font-size: clamp(50px, 8vw, 70px);
+  margin: 30px 0;
+  color: #2c2c2c;
+}
+
+/* Button Group */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;   /* important for small screens */
+}
+
+/* Buttons */
+.btn {
+  flex: 1 1 120px;   /* responsive button width */
+  padding: 12px 20px;
+  font-size: clamp(14px, 2vw, 18px);
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 500;
+  min-width: 100px;
+}
+
+/* Button Colors */
+.decrease {
+  background: #e53935;
+  color: white;
+}
+
+.reset {
+  background: #dcdcdc;
+  color: #333;
+}
+
+.increase {
+  background: #2962ff;
+  color: white;
+}
+
+.btn:hover {
+  transform: translatey(-3px);
+  opacity: 0.9;
+}
